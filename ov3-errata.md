@@ -2,3 +2,12 @@
 
 1. L1 is wrong in the schematic and on the board; it is 2.2uH, and should be 4.7uH or 10uF per the datasheet.
 2. The wrong capacitors were ordered for the 10uF ceramic caps (ordered 0.01uF caps!).  (Fix: 10uF tantalum caps were substituted for the power supply (since this is critical), and 4.7uF ceramic caps were substituted for the 10uF bulk decoupling capacitors.)
+3. DONE is missing a 330-ohm pullup.  (Fix:  Added R18 to OV3.1, and soldered a resistor onto ov3 boards.)
+4. PROG is missing a 10K pullup.  (Fix:  Added R19 to OV3.1, and soldered a resistor onto ov3 boards.)
+5. INIT_B is missing a 10K pullup.  (Fix:  Added R20 to OV3.1, and soldered a resistor onto ov3 boards.)
+6. HSWAPEN (RAM_RAS_B) is missing a 10K pulldown.  (Fix: Added R21 to OV3.1 … it's not clear whether this is actually necessary or just good practice.)
+7. CCLK might need termination.  (Fix: Added 33-ohm resistor R22 to OV3.1)
+8. CLKOUT might need termination.  (Fix: Added 33-ohm resistor R23 to OV3.1)
+9. L1 is difficult to solder with an iron; the pads could be made a bit bigger.
+10. U4 (the ULPI PHY) is difficult to hand-solder, but there is probably nothing to be done about it
+11. C8 and C9 have spurious "10u" marking on the PCB (they should really be 4.7uF)
