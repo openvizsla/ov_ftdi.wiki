@@ -11,3 +11,4 @@
 9. L1 is difficult to solder with an iron; the pads could be made a bit bigger.
 10. U4 (the ULPI PHY) is difficult to hand-solder, but there is probably nothing to be done about it
 11. C8 and C9 have spurious "10u" marking on the PCB (they should really be 4.7uF)
+12. 3 vias are untented on the top layer
