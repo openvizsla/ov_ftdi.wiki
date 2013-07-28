@@ -13,4 +13,4 @@
 11. C8 and C9 have spurious "10u" marking on the PCB (they should really be 4.7uF)
 12. 3 vias are untented on the top layer
 13. The serial number space on the silkscreen is too short to fit a serial number sticker.
-14. The JTAG is wired up incorrectly in the schematic; the signals TDI, TDO, and TCK are rotated by one.
+14. The JTAG is wired up incorrectly in the schematic; the FPGA signals TDI, TDO, and TCK are rotated by one.
