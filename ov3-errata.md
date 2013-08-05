@@ -14,3 +14,4 @@
 12. 3 vias are untented on the top layer (fixed in OV3.1)
 13. The serial number space on the silkscreen is too short to fit a serial number sticker. (fixed in OV3.1)
 14. The JTAG is wired up incorrectly in the schematic; the FPGA signals TDI, TDO, and TCK are rotated by one. (fixed in OV3.1)
+15. Y1 (the 26MHz ULPI PHY) needs a 1MOhm resistor soldered in parallel to it for the oscillator to work.
