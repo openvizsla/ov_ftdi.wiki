@@ -14,5 +14,6 @@
 12. 3 vias are untented on the top layer (fixed in OV3.1)
 13. The serial number space on the silkscreen is too short to fit a serial number sticker. (fixed in OV3.1)
 14. The JTAG is wired up incorrectly in the schematic; the FPGA signals TDI, TDO, and TCK are rotated by one. (fixed in OV3.1)
-15. Y1 (the 26MHz ULPI PHY) needs a 1MOhm resistor soldered in parallel to it for the oscillator to work.
-16. ACBUS4 (AKA SIWUA) on the FTDI should be pulled up to +3.3v and/or connected to the FPGA (perhaps via TP15).
+15. Y1 (the 26MHz ULPI PHY) needs a 1MOhm resistor soldered in parallel to it for the oscillator to work. (fixed in OV3.1)
+16. ACBUS4 (AKA SIWUA) on the FTDI should be pulled up to +3.3v and/or connected to the FPGA (perhaps via TP15). (fixed in OV3.1)
+17. Add +5v and +1.2v to spare I/O header P4 (fixed in OV3.1)
