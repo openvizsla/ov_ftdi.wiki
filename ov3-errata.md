@@ -18,3 +18,4 @@
 16. ACBUS4 (AKA SIWUA) on the FTDI should be pulled up to +3.3v and/or connected to the FPGA (perhaps via TP15). (fixed in OV3.1)
 17. Add +5v and +1.2v to spare I/O header P4 (fixed in OV3.1)
 18. Space out LEDs and make LED1-LED3 red, yellow, green to make it easier to distinguish them (fixed in OV3.1)
+19. Add optional SMA triggering input and output jacks "(trig in, 50 ohm par term to GND, trig-out direct to GPIO)"
