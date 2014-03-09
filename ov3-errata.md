@@ -18,4 +18,9 @@
 16. ACBUS4 (AKA SIWUA) on the FTDI should be pulled up to +3.3v and/or connected to the FPGA (perhaps via TP15). (fixed in OV3.1)
 17. Add +5v and +1.2v to spare I/O header P4 (fixed in OV3.1)
 18. Space out LEDs and make LED1-LED3 red, yellow, green to make it easier to distinguish them (fixed in OV3.1)
-19. Add optional SMA triggering input and output jacks "(trig in, 50 ohm par term to GND, trig-out direct to GPIO)"
+19. Add optional SMA triggering input and output jacks "(trig in, 50 ohm par term to GND, trig-out direct to GPIO)" (fixed in ov3.1)
+
+# OV3.1 errata
+1. Due to a layout error, the +5v rail is disconnected from the input of the +1.2v switching supply.  Workaround: Jumper from the left side of C10 to the +5v testpoint.
+2. Due to a layout error, the +1.2v testpoint is not connected to anything.   Workaround: Probe the +1.2v rail at the left side of C1 or the top side of L1, if necessary.
+3. INIT_B is getting pulled down to +1.08v after FPGA configuration, for an unknown reason.  This makes ovctl.py think that there was a CRC error uploading the bitstream to the FPGA.  Workaround:  disable checking the INIT_B pin (it's redundant in this application).
