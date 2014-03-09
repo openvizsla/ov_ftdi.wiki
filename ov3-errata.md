@@ -24,3 +24,4 @@
 1. Due to a layout error, the +5v rail is disconnected from the input of the +1.2v switching supply.  Workaround: Jumper from the left side of C10 to the +5v testpoint.
 2. Due to a layout error, the +1.2v testpoint is not connected to anything.   Workaround: Probe the +1.2v rail at the left side of C1 or the top side of L1, if necessary.
 3. INIT_B is getting pulled down to +1.08v after FPGA configuration, for an unknown reason.  This makes ovctl.py think that there was a CRC error uploading the bitstream to the FPGA.  Workaround:  disable checking the INIT_B pin (it's redundant in this application).
+4. Bottom silkscreen labels for P4 no longer match the labels on the top silkscreen.
