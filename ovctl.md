@@ -48,6 +48,6 @@ Provisioning (DANGEROUS):
 * eep-erase
 
 	Reset the FT2232H EEPROM to unprogrammed status; this will reset the VID/PID to 0403/6010 and may cause problems unless you unload the FTDI kernel driver.
-* eep-program <serialno>
+* eep-program \<serialno\>
 
 	Programs the correct OV3 USB descriptor into EEPROM, including the serial number and FPGA type.
