@@ -41,6 +41,10 @@ Prerequisites:
 * Compile and install libusb-1.0 in /usr/local
 * Install python33 and py33-crcmod using MacPorts
 
+Alternatively they can be installed with [Homebrew](http://brew.sh)
+* Install `libusb` and `python3` formulas via `brew`
+* Install `crcmod` package via `pip3`
+
 Steps to compile:
 
     $ cd ov_ftdi/software/host
