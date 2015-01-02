@@ -4,7 +4,7 @@ In OS X, USB Prober.app will tell you the speed of the device:
 
 You can capture the descriptor, etc, by starting ovctl before plugging the device in:
 
-    $ python3.3 ./ovctl.py -p ov3.fwpkg sniff hs
+    $ ./ovctl.py -p ov3.fwpkg sniff hs
     [   F    ]   0.267814 d=  0.267814 [   .0 +267814.250] [  0]  
     [        ]   1.123487 d=  0.855673 [255.7 +  0.600] [  3] IN   : 2.1 
     [        ]   1.123488 d=  0.000001 [255.7 +  1.250] [  1] ACK 
