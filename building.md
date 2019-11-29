@@ -4,7 +4,7 @@ To check out the entire OpenVizsla distribution (Altium design files, firmware s
 
 The OpenVizsla “firmware” runs on the Xilinx Spartan6 FPGA; you will need the free (but proprietary, bloated and DRM’d) Xilinx ISE Webpack toolchain to build it.  The latest known-working version is 14.6.
 
-You will also need python3.3 to use migen / mibuild, which compile a simple Python-based HDL into Verilog and then automatically invoke the Xilinx tools (as long as your systemtem is correctly configured — ISE should be installed in /opt/Xilinx).  If you do not want to build the firmware yourself, you can download the latest version at <tbd>.
+You will also need python3.5+ to use migen / mibuild, which compile a simple Python-based HDL into Verilog and then automatically invoke the Xilinx tools (as long as your system is correctly configured — ISE should be installed in `/opt/Xilinx` or `C:\Xilinx` on Windows).  If you do not want to build the firmware yourself, you can download the latest version at <tbd>.
 
 ## Building under Linux
 
@@ -14,7 +14,14 @@ You will also need python3.3 to use migen / mibuild, which compile a simple Pyth
 After a few minutes, you will end up with build/ov3.fwpkg.
 
 ## Building under Windows
-TBD (is this actually possible with mibuild?)
+
+```batch
+cd ov_ftdi\software\fpga\ov3
+set PYTHONPATH=..\migen;..\misoc
+python build.py -p
+```
+
+After a few minutes, you will end up with build/ov3.fwpkg.
 
 ---
 
