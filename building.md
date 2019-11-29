@@ -6,28 +6,31 @@ The OpenVizsla “firmware” runs on the Xilinx Spartan6 FPGA; you will need th
 
 You will also need python3.3 to use migen / mibuild, which compile a simple Python-based HDL into Verilog and then automatically invoke the Xilinx tools (as long as your systemtem is correctly configured — ISE should be installed in /opt/Xilinx).  If you do not want to build the firmware yourself, you can download the latest version at <tbd>.
 
-##Building under Linux:
+## Building under Linux
 
     $ cd ov_ftdi/software/fpga/ov3
     $ make
 
 After a few minutes, you will end up with build/ov3.fwpkg.
 
-##Building under Windows:   
+## Building under Windows
 TBD (is this actually possible with mibuild?)
+
+---
 
 Once the build process has completed successfully, you will have an ‘ov3.fwpkg’ file in the build/ directory. The output file can be found in build/ov3.fwpkg. The 'fwpkg' file is a zip archive containing the FPGA bitstream and associated runtime information. The runtime information includes a register map so the software tooling can automatically refer to registers by name.  You will probably want to copy this file into the same directory as ovctl.py (see below).
 
 
-#Building host software
+# Building host software
+
 Currently, the host software is a command line utility called ovctl.py; it invokes C code (libov) to communicate with the device.  There is also an experimental, barebones Wireshark analyzer.
 
-##ovctl:
+## ovctl
 
-###Building under Linux:
+### Building under Linux
+
 Prerequisites: 
 * Install libusb-1.0.0-dev and python3.3-dev
-
 
 Steps to compile:
 
@@ -36,7 +39,8 @@ Steps to compile:
 
 You will end up with a libov.so file.
 
-###Building under OS X:
+### Building under OS X
+
 Prerequisites:
 * Compile and install libusb-1.0 in /usr/local
 * Install python33 and py33-crcmod using MacPorts
@@ -52,6 +56,7 @@ Steps to compile:
 
 You will end up with a libov.dylib file.
 
-###Building under Windows:
+### Building under Windows
+
 TBD
 
